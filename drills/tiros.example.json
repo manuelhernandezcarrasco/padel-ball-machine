@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "tiros": [
+    { "id": "volea-derecha-izq", "nombre": "Volea derecha – lado izquierdo", "lado": "izq", "tipo": "volea",
+      "velocidad_kmh": 45, "efecto": 0, "giro_deg": -15, "altura_deg": 5 },
+    { "id": "volea-reves-izq", "nombre": "Volea revés – lado izquierdo", "lado": "izq", "tipo": "volea",
+      "velocidad_kmh": 45, "efecto": 0, "giro_deg": -25, "altura_deg": 5 },
+    { "id": "bandeja-izq", "nombre": "Bandeja – lado izquierdo", "lado": "izq", "tipo": "bandeja",
+      "velocidad_kmh": 55, "efecto": 20, "giro_deg": -20, "altura_deg": 35 }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "ejercicios": [
+    {
+      "id": "voleas-alternadas",
+      "nombre": "Voleas alternadas derecha / revés",
+      "pasos": [
+        { "tiro": "volea-derecha-izq", "pausa_s": 3 },
+        { "tiro": "volea-reves-izq",  "pausa_s": 3 }
+      ],
+      "repeticion": { "modo": "veces", "n": 10 },
+      "orden": "secuencial",
+      "alternar_lado": false
+    },
+    {
+      "id": "red-y-atras",
+      "nombre": "Mixto volea + globo",
+      "pasos": [
+        { "tiro": "volea-derecha-izq", "pausa_s": 3 },
+        { "tiro": "bandeja-izq",       "pausa_s": 5 }
+      ],
+      "repeticion": { "modo": "minutos", "n": 5 },
+      "orden": "secuencial",
+      "alternar_lado": true
+    }
+  ]
+}
